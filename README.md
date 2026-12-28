@@ -1,36 +1,34 @@
 # Airbnb Data Analytics Project
 
-## Project Overview
-This project focuses on Exploratory Data Analysis (EDA) of Airbnb listings to understand listing distribution, room types and pricing patterns across different neighbourhood groups.
+## Objective
+Perform Exploratory Data Analysis (EDA) on Airbnb listings to understand listing distribution, room types, pricing patterns, and review-price relationships across neighbourhood groups.
 
 ## Tools & Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- Jupyter Notebook / Google Colab
 
 ## Project Workflow
 1. Data Loading and Exploration
-2. Data Quality Assessment
-3. Data Cleaning and Preprocessing
-4. Missing Value Treatment
-5. Exploratory Data Analysis
-6. Data Visualization
-7. Dashboard Creation
+2. Data Quality Assessment, Cleaning, and Missing Value Treatment
+3. Exploratory Data Analysis and Visualization
 
 ## Key Analysis
-- Airbnb listings by neighbourhood group
-- Distribution of room types
-- Average and median listing prices
-- Price distribution across room types
-- Price distribution across neighbourhood groups
-- Relationship between reviews and prices
+- Listing counts and price distributions by neighbourhood group
+- Room-type share and price comparisons across room types
+- Average vs. median pricing and relationship with reviews
+
+## Dataset
+Source: `Airbnb_Open_Data.xlsx`. Note: The notebook originally loads the file from the Colab path `/content/Airbnb_Open_Data.xlsx`.
+
+## Key Findings
+- Listing counts, room types, and price patterns vary noticeably across neighbourhood groups.
+- Review the notebook outputs for detailed distributions and comparisons.
+
+## How to Run
+1. Install dependencies: `pip install -r requirements.txt`
+2. Open `Airbnb_Data_Analytics.ipynb` in Jupyter Notebook or Google Colab and run the cells.
 
 ## Project Files
 - `Airbnb_Data_Analytics.ipynb` – Jupyter Notebook
-- `Airbnb_Open_Data.xlsx` – Dataset (if redistribution is permitted)
-
-## Objective
-To explore Airbnb listing data, identify patterns and communicate insights through data visualization.
+- `requirements.txt` – Python dependencies
+- `README.md` – Project documentation
